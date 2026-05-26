@@ -1,4 +1,4 @@
-const API = "https://cloudcraft.onrender.com";
+const API = "http://127.0.0.1:8000";
 
 const box = document.querySelector(".weather-box");
 const btn = document.getElementById("searchBtn");
@@ -13,7 +13,6 @@ const visibility = document.getElementById("visibility");
 const pressure = document.getElementById("pressure");
 const sunrise = document.getElementById("Sunrise");
 const sunset = document.getElementById("Sunset");
-const tempMinMax = document.getElementById("temp_min_max");
 const timezone = document.getElementById("timezone");
 
 btn.addEventListener("click", async () => {
@@ -36,7 +35,6 @@ btn.addEventListener("click", async () => {
             temp.innerHTML = `<strong>Temperature:</strong> ${data.temp} °C`;
             weather.innerHTML = `<strong>Condition:</strong> ${data.weather}`;
             feelslike.innerHTML = `<strong>Feels Like:</strong> ${data.feels_like} °C`;
-            tempMinMax.innerHTML = `<strong>Min / Max:</strong> ${data.temp_min} °C / ${data.temp_max} °C`;
             humidity.innerHTML = `<strong>Humidity:</strong> ${data.humidity}%`;
             windspeed.innerHTML = `<strong>Wind Speed:</strong> ${data.wind_speed} m/s`;
             visibility.innerHTML = `<strong>Visibility:</strong> ${data.visibility} m`;
