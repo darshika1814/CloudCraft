@@ -97,3 +97,12 @@ button:hover{
 strong{
     color: #111827;
 }
+
+.tagline{
+    margin-top: -15px;
+    margin-bottom: 25px;
+    color: #6b7280;
+    font-size: 0.95rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
